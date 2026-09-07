@@ -1,0 +1,5 @@
+img_eval/
+7_System_Architecture_Diagram_V5.png
+dashboard/.gitignore
+dashboard/data/
+dashboard/docker/
