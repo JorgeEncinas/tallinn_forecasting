@@ -1,4 +1,4 @@
-## Proof-of-concept Foot Traffic forecasting system for Old Town Tallinn
+# Proof-of-concept Foot Traffic forecasting system for Old Town Tallinn
 
 **Authors:** Jorge Encinas, Het Patel, and Tanishk Singh.
 
@@ -15,8 +15,7 @@ We evaluated several time series forecasting architectures across multiple hyper
 * **ARIMA + Fourier Terms**
 * **Prophet**
 
-## Key Model Takeaway
-We found that an MSTL model integrated with exogenous weather features achieved the best inference, aided by periodic re-training to mitigate model drift.
+We found that an MSTL model integrated with exogenous weather features achieved the best performance, aided by periodic re-training to mitigate model drift.
 
 On six months worth of data, training takes about a minute or two. As such, we consider it a realistic and pragmatic choice.
 
